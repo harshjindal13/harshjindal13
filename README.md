@@ -29,6 +29,17 @@ Save YouTube videos and X posts, find them again by name, and share your library
 
 **Tech:** React · TypeScript · Node.js · Express · MongoDB · Mongoose · Clerk
 
+### [Kernelcode](https://github.com/harshjindal13/Kernelcode)
+
+A minimal **coding agent for the terminal** that gives a language model controlled access to the filesystem and shell, and works through a task in a read-act loop.
+
+- Anthropic, Google Gemini and Groq behind a single streaming interface
+- File, shell and git tools, with permission prompts before changes
+- Full-screen terminal UI, plus one-shot and REPL modes
+- Session saving and resuming, with context compaction for long conversations
+
+**Tech:** TypeScript · Node.js · Ink · React · Vitest
+
 ### [Fellowdraw](https://github.com/harshjindal13/Fellowdraw)
 
 A **real-time collaborative drawing application** built to explore interactive drawing and real-time communication.
