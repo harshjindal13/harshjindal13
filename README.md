@@ -18,7 +18,7 @@ I'm a B.Tech Computer Science student (2027) interested in building practical we
 
 ## Featured Projects
 
-### [BrainDock](https://github.com/harshjindal13/braindock) · [Live demo](https://braindock.harshjindal.dev)
+### [BrainDock](https://github.com/harshjindal13/braindock) · [Live link](https://braindock.harshjindal.dev)
 
 Save YouTube videos and X posts, find them again by name, and share your library with one read-only link.
 
