@@ -1,11 +1,11 @@
 # Hi, I'm Harsh Jindal
 
-**Software Engineer | Backend-focused Full-Stack Developer**
+**Backend-focused Full-Stack Developer | B.Tech CSE '27**
 
 I'm a B.Tech Computer Science student (2027) interested in building practical web applications, backend services, and clean APIs. I enjoy understanding how systems work and improving projects through hands-on development.
 
-- Currently strengthening my skills in **Java, Data Structures & Algorithms, and backend development**
-- Interested in **Software Engineering, Backend Development, and Full-Stack Development**
+- Currently learning **agentic AI**
+- Solved **150+ problems** on [LeetCode](https://leetcode.com/u/harshjindal13/), mainly in Java
 - Open to **internship and entry-level software engineering opportunities**
 
 ## Tech Stack
@@ -18,16 +18,16 @@ I'm a B.Tech Computer Science student (2027) interested in building practical we
 
 ## Featured Projects
 
-### [BrainDock](https://github.com/harshjindal13/braindock)
+### [BrainDock](https://github.com/harshjindal13/braindock) · [Live demo](https://braindock.harshjindal.dev)
 
-A content-saving and sharing web application for organizing useful online resources.
+Save YouTube videos and X posts, find them again by name, and share your library with one read-only link.
 
-- Authentication with JWT and password hashing
-- Backend APIs built with Node.js and Express
+- Authentication with Clerk, including Google sign-in
+- REST API built with Node.js and Express, with zod input validation
 - MongoDB and Mongoose for data storage
-- Supports sharing content from platforms such as YouTube and X
+- Frontend deployed on Vercel, API on Azure App Service with GitHub Actions
 
-**Tech:** React · TypeScript · Node.js · Express · MongoDB · Mongoose
+**Tech:** React · TypeScript · Node.js · Express · MongoDB · Mongoose · Clerk
 
 ### [Fellowdraw](https://github.com/harshjindal13/Fellowdraw)
 
