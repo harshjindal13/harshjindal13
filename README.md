@@ -10,11 +10,34 @@ I'm a B.Tech Computer Science student (2027) interested in building practical we
 
 ## Tech Stack
 
-**Languages:** Java · JavaScript · TypeScript · Python  
-**Frontend:** React · Next.js · HTML · CSS  
-**Backend:** Node.js · Express.js · REST APIs · WebSockets  
-**Databases & ORM:** PostgreSQL · MongoDB · Prisma · Mongoose  
-**Tools & DevOps:** Git · GitHub · Docker · Linux
+<p align="center">
+  <img src="https://img.shields.io/badge/-Java-E76F00?labelColor=555&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/-JavaScript-B7A100?labelColor=555&logo=javascript&logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-5.9-3178C6?labelColor=555&logo=typescript&logoColor=white" alt="TypeScript 5.9" />
+  <img src="https://img.shields.io/badge/-Python-3776AB?labelColor=555&logo=python&logoColor=white" alt="Python" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-19-149ECA?labelColor=555&logo=react&logoColor=white" alt="React 19" />
+  <img src="https://img.shields.io/badge/Next.js-16-000000?labelColor=555&logo=nextdotjs&logoColor=white" alt="Next.js 16" />
+  <img src="https://img.shields.io/badge/-HTML-E34F26?labelColor=555&logo=html5&logoColor=white" alt="HTML" />
+  <img src="https://img.shields.io/badge/-CSS-663399?labelColor=555&logo=css&logoColor=white" alt="CSS" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Node.js-24-5FA04E?labelColor=555&logo=nodedotjs&logoColor=white" alt="Node.js 24" />
+  <img src="https://img.shields.io/badge/Express-5-000000?labelColor=555&logo=express&logoColor=white" alt="Express 5" />
+  <img src="https://img.shields.io/badge/REST-APIs-0A7EA4?labelColor=555" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/Realtime-WebSockets-6E56CF?labelColor=555" alt="WebSockets" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/PostgreSQL-Prisma%207-4169E1?labelColor=555&logo=postgresql&logoColor=white" alt="PostgreSQL with Prisma 7" />
+  <img src="https://img.shields.io/badge/MongoDB-Mongoose%209-47A248?labelColor=555&logo=mongodb&logoColor=white" alt="MongoDB with Mongoose 9" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/-Git-F05032?labelColor=555&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/-GitHub-181717?labelColor=555&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/-Docker-2496ED?labelColor=555&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/-Linux-A67C00?labelColor=555&logo=linux&logoColor=white" alt="Linux" />
+</p>
 
 ## Featured Projects
 
