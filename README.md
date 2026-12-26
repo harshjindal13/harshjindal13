@@ -75,6 +75,7 @@ A **real-time collaborative drawing application** built to explore interactive d
 
 ## Connect
 
+- [Portfolio](https://harshjindal.dev)
 - [LinkedIn](https://www.linkedin.com/in/harshjindal13/)
 - [GitHub](https://github.com/harshjindal13)
 
